@@ -1,6 +1,4 @@
 .header-logo {
-  width: 115px;
-  height: 24px;
   font-weight: 700;
   font-size: 18px;
   line-height: 1.3;
@@ -27,4 +25,15 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;
+}
+
+.header-adress {
+  font-style: normal;
+}
+
+.header-list-link:hover,
+.header-list-link:focus,
+.header-adress-link:hover,
+.header-adress-link:focus {
+  color: #404bbf;
 }
